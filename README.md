@@ -28,6 +28,9 @@ DhruvXT/DhhruvXT is a ✨ special ✨ repository because its `README.md` (this f
 You can click the Preview link to take a look at your changes.
 --->
 
+## ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
 ## 📈 Github Status:
 ![DhruvXT's Status](https://github-readme-stats.shion.dev/api?username=DhruvXT&theme=radical&hide_border=false&include_all_commits=false&count_private=false)
 
@@ -92,9 +95,6 @@ You can click the Preview link to take a look at your changes.
   </a>
 </p>
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
-## ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ## 🎮 Play My Game:
 <p align="left">
